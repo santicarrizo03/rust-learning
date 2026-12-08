@@ -1,7 +1,7 @@
-fn main () {
+pub fn run() {
     let server_name: &str = "AWS-Web-Server";
     let instance_id: &str = "i-1234567890";
-    let mut  cpu_usage: f64 = 35.5;
+    let mut cpu_usage: f64 = 35.5;
     let memory_usage: u32 = 4096;
     let server_status: bool = true;
 
