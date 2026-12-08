@@ -1,10 +1,9 @@
-// fn main() {
-//     println!("Hello, world!");
-// }
+fn main() {
+    println!("Hello, world!");
+    datatypes();
+}
 
-
-
-fn main () {
+fn datatypes () {
     let server_name: &str = "AWS-Web-Server";
     let instance_id: &str = "i-1234567890";
     let mut  cpu_usage: f64 = 35.5;
@@ -20,5 +19,3 @@ fn main () {
     cpu_usage = 82.5;
     println!("Updated CPU Usage: {}%", cpu_usage);
 }
-
-
